@@ -1,0 +1,16 @@
+{
+  "name": "QuantDash AI – Crypto Terminal & Backtester",
+  "short_name": "QuantDash AI",
+  "description": "Real-time WebSocket crypto trading terminal, multi-factor signal engine, and historical strategy backtesting dashboard.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090c12",
+  "theme_color": "#090c12",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

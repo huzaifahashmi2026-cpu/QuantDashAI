@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuantDash AI – Real-Time Crypto Terminal &amp; Backtester</title>
+    <meta
+      name="description"
+      content="Stream live WebSocket crypto prices, generate instant multi-factor trading signals, and backtest strategies with win rate, return, and drawdown analytics."
+    />
+    <meta
+      name="keywords"
+      content="crypto trading terminal, real-time websocket market data, trading signals, algorithmic backtesting, equity curve, max drawdown, win rate, sharpe ratio, bitcoin technical analysis, RSI MACD EMA Bollinger VWAP, AI market analysis"
+    />
+    <meta name="author" content="QuantDash AI" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#f6f8fb" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="format-detection" content="telephone=no" />
+    <script>
+      try {
+        if (localStorage.getItem('qd_theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="mask-icon" href="/favicon.svg" color="#10b981" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="canonical" href="__CANONICAL_URL__" />
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Discovery Index" href="/llms.txt" />
+    <meta name="monetag" content="d7b507a97d07bf72f407702939690cfe" />
+
+    <!-- OpenGraph / Social Cards -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="QuantDash AI" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="__CANONICAL_URL__" />
+    <meta property="og:title" content="QuantDash AI – Real-Time Crypto Terminal &amp; Backtester" />
+    <meta
+      property="og:description"
+      content="Stream live WebSocket crypto prices, generate instant multi-factor trading signals, and backtest strategies with win rate, return, and drawdown analytics."
+    />
+    <meta property="og:image" content="__OG_IMAGE_URL__" />
+    <meta property="og:image:alt" content="QuantDash AI real-time quantitative crypto terminal and equity curve visualization" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="QuantDash AI – Real-Time Crypto Terminal &amp; Backtester" />
+    <meta
+      name="twitter:description"
+      content="Stream live WebSocket crypto prices, generate instant multi-factor trading signals, and backtest strategies with win rate, return, and drawdown analytics."
+    />
+    <meta name="twitter:image" content="__OG_IMAGE_URL__" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org @graph for Search Engines & AI Answer Engines) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "QuantDash AI",
+            "url": "__CANONICAL_URL__",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript and WebSocket support",
+            "description": "Real-time WebSocket cryptocurrency trading terminal featuring instant multi-factor technical signal generation, interactive historical backtesting with total return, win rate, Sharpe ratio, and maximum drawdown analytics, plus AI-assisted market synthesis.",
+            "featureList": [
+              "Full-duplex WebSocket tick streaming with multi-exchange failover",
+              "Interactive candlestick and area charts with EMA, Bollinger Bands, VWAP, RSI, and MACD",
+              "Real-time multi-factor quantitative signal engine (BUY/SELL/NEUTRAL)",
+              "Historical strategy backtesting with equity curve, drawdown chart, and trade ledger",
+              "Position sizing and risk-to-reward calculator",
+              "CSV trade export and AI-powered market thesis synthesis"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "name": "QuantDash AI",
+            "url": "__CANONICAL_URL__",
+            "description": "Real-time quantitative cryptocurrency trading terminal and strategy backtesting platform.",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "__CANONICAL_URL__?symbol={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How does QuantDash AI stream real-time market data?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "QuantDash AI uses full-duplex WebSockets instead of REST polling to ingest tick-by-tick price updates and trades, dynamically updating live OHLCV candles, technical indicators, and quantitative signals with minimal latency."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What metrics does the QuantDash AI Backtesting Dashboard calculate?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The backtesting engine computes Total Return, Net P&L, Alpha versus Buy & Hold, Win Rate, Maximum Drawdown (percentage, dollar, and bar duration), Sharpe Ratio, Sortino Ratio, Profit Factor, Expectancy (in dollars and R-multiples), Average Win/Loss, Max Consecutive Wins/Losses, and Total Fees Paid."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which trading strategies and indicators are supported?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "QuantDash AI supports Quant Multi-Factor, EMA Trend Cross, RSI Mean Reversion, and Bollinger Squeeze Breakout strategies using EMA (9/21/50), Wilder-smoothed RSI (14), Stochastic RSI, MACD (12/26/9), ATR (14), ADX (14), Bollinger Bands (20,2), and Rolling VWAP (24)."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Trading Terminal",
+                "item": "__CANONICAL_URL__"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Backtesting Dashboard",
+                "item": "__CANONICAL_URL__?view=backtest"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "System Architecture",
+                "item": "__CANONICAL_URL__?view=architecture"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-qd-bg text-qd-text antialiased selection:bg-qd-bull/20 selection:text-qd-text">
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width: 780px; margin: 40px auto; padding: 24px; font-family: system-ui, sans-serif; color: #0f172a; background: #f6f8fb;">
+        <h1>QuantDash AI — Real-Time Crypto Terminal &amp; Strategy Backtester</h1>
+        <p>
+          QuantDash AI streams live cryptocurrency tick data over WebSockets, computes Wilder-smoothed RSI, MACD, EMA, Bollinger Bands, ATR, ADX, and VWAP in real time, and backtests quantitative trading signals with Total Return, Win Rate, Sharpe Ratio, Profit Factor, and Maximum Drawdown analytics.
+        </p>
+        <p>Please enable JavaScript to launch the interactive trading terminal and backtesting dashboard.</p>
+        <p>
+          Machine-readable index: <a href="/llms.txt" style="color: #10b981;">/llms.txt</a> ·
+          <a href="/sitemap.xml" style="color: #10b981;">/sitemap.xml</a>
+        </p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

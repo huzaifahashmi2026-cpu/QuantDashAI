@@ -1,0 +1,8 @@
+{
+  "name": "Remix QuantDash AI",
+  "description": "AI-powered Market Analysis and Trading Signal Application",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
